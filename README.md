@@ -1,0 +1,53 @@
+# CROSS Codex
+
+A bíblia do universo **CROSS**: investigação paranormal cristã em São Paulo, com teologia reformada, horror e um jogo de tabuleiro.
+
+> *"Se eu encontro em mim um desejo que nenhuma experiência neste mundo pode satisfazer, a explicação mais provável é que fui feito para outro mundo."* (C. S. Lewis, epígrafe de *Hedonilatria*)
+
+Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
+
+---
+
+## Índice
+
+### Mundo
+- [Tese e tom](mundo/tese-e-tom.md): do que a CROSS fala e como ela soa
+- [Cosmologia](mundo/cosmologia.md): Glória, espaço negativo, portões, despertar, caminhos
+- [As Heresias](mundo/heresias.md): o triângulo Teoritmos, Vetignose e Hedonilatria
+- [A CROSS](mundo/cross.md): a organização, a Fortaleza de Hebrom e as Casas nobres
+- [Lugares](mundo/lugares.md): São Paulo, a Boate Madame, Hebrom
+- [Bestiário](mundo/bestiario.md): famílias de criaturas e o que as combate
+
+### Personagens
+- [Protagonistas](personagens/protagonistas.md): Paulo/Nic e a Menina Cinza
+- [A CROSS](personagens/cross.md): Cello, Ophelia, Nicodemus, Ian, Zenith, Gregório...
+- [A Hedonilatria](personagens/hedonilatria.md): Madame, Haás, Bernardes, o Leilão
+- [O mundo civil](personagens/civis.md): Ric, Ceci, Silas, os amigos da igreja
+
+### Livro: *Hedonilatria*
+- [Visão geral](livro/hedonilatria/README.md)
+- [Outline mestre (19 capítulos + epílogo)](livro/hedonilatria/outline.md)
+- [Estado do rascunho](livro/hedonilatria/rascunho.md): o que já está em prosa e o que ainda é nota
+- [Notas teológicas](livro/hedonilatria/notas-teologicas.md)
+
+### Jogo de tabuleiro
+- [Visão geral e regras conhecidas](jogo/README.md)
+- [Caçadores](jogo/cacadores.md)
+- [Monstros](jogo/monstros.md)
+- [Heresias (chefes)](jogo/heresias.md)
+- [Itens](jogo/itens.md)
+- [Cartas de comportamento](jogo/comportamento.md)
+- [Rito: o card game dentro do universo](jogo/rito.md)
+
+### Referência
+- [Glossário](glossario.md)
+- [Pendências e inconsistências](PENDENCIAS.md): **comece por aqui antes de escrever**
+
+---
+
+## Convenções deste repositório
+
+- **Cânone** é o que está escrito no livro ou nas cartas.
+- **`[inferido]`** marca uma dedução a partir do material que ainda precisa de confirmação.
+- **`[aberto]`** marca uma decisão de mundo que ainda não foi tomada.
+- Quando o rascunho e o outline revisado discordam, **o outline vence**. As diferenças ficam registradas em [PENDENCIAS.md](PENDENCIAS.md).
