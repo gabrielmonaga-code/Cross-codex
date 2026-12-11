@@ -11,6 +11,7 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 ## Índice
 
 ### Mundo
+- [Limites e alcance](mundo/limites.md): **a missão e as regras do mundo. Leia antes de criar qualquer coisa**
 - [Tese e tom](mundo/tese-e-tom.md): do que a CROSS fala e como ela soa
 - [Cosmologia](mundo/cosmologia.md): Glória, espaço negativo, portões, despertar, caminhos
 - [As Heresias](mundo/heresias.md): o triângulo Teoritmos, Vetignose e Hedonilatria
