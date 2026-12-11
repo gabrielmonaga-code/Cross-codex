@@ -15,7 +15,7 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 - [Tese e tom](mundo/tese-e-tom.md): do que a CROSS fala e como ela soa
 - [Cosmologia](mundo/cosmologia.md): Glória, espaço negativo, portões, despertar, caminhos
 - [As Heresias](mundo/heresias.md): o triângulo Teoritmos, Vetignose e Hedonilatria
-- [Tecnologia](mundo/tecnologia.md): engenharia reversa dos Construtos
+- [Tecnologia](mundo/tecnologia.md): os Construtos, feitos e vivos, e a tecnologia nascida deles
 - [A CROSS](mundo/cross.md): a organização, a Fortaleza de Hebrom e as Casas nobres
 - [Lugares](mundo/lugares.md): São Paulo, a Boate Madame, Hebrom
 - [Bestiário](mundo/bestiario.md): famílias de criaturas e o que as combate
