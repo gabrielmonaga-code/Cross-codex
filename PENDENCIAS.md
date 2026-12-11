@@ -44,9 +44,34 @@ Lista de decisões abertas e contradições encontradas no material. Marque `[x]
 - [ ] **Cartas duplicadas:** Etéreo Ecoante ×2, Floral Fúngico ×2, Hypokryte ×2.
 - [ ] **Arte repetida:** Herege e Papa de Etdra; Médico descarnado e Hypokryte #2 estão sem arte.
 - [ ] **Família Etéreo** e **família Floral** têm só dois subtipos únicos cada (falta o terceiro).
-- [ ] **Itens com subtipo que não bate:** Adaga ("predatórios"), Sino ("Arcanos" em vez de Místico), Sal ("domésticos"), Lupa ("mecânicos").
+- [x] ~~Adaga ("predatórios") e Sal ("domésticos")~~: resolvido pelo RPG; o que precisa mudar são as **cartas de monstro** ("Bestial Natural" → Predatório, "Bestial Engenhado" → Doméstico).
+- [ ] **Itens com subtipo que ainda não bate:** Sino da besta ("Arcanos" em vez de Místico), Lupa detectora ("mecânicos" em vez de Construto Arcano).
 - [ ] **Dois itens para o Etéreo Ecoante** (Aspersório e Câmera oclusa).
-- [ ] **Crucifixo** combate "Gnósticos Corrompidos", que não existem como monstro.
+- [ ] **Crucifixo** combate Gnósticos Corrompidos: o tipo existe no RPG, mas ainda **falta a carta de monstro**.
 - [ ] **Falta item** para o Construto maldito.
 - [ ] **Escala de stats:** os valores vão de 3 a 70 de ataque. Definir a escala e o significado dos números dos caçadores.
 - [ ] Erro de digitação: "Item usado para **combate** Florais Ancestrais".
+
+## RPG
+
+### Lacunas
+- [ ] **Lista de Passados**: a criação de personagem pede, mas ainda não existe.
+- [ ] **Vida e Sanidade iniciais** de cada classe: o texto diz que a classe define, mas os números não aparecem.
+- [ ] **Selos de nível 2 a 4**, **selos negros** (Passo Negro) e **selos de invocação** (Invocador).
+- [ ] **Lista de armas**: só a pistola automática (1d8 perfurante).
+- [ ] **Andarilho e Lança** não têm habilidades exclusivas como o Nazireu tem (pode ser intencional).
+- [ ] **Portões e despertar** (Controle, Mundo, portão duplo, Querubim/Seraphim/Ophanim) não aparecem no RPG. Como se ligam às classes?
+- [ ] **Antiquário** e **Espectromancia** existem no livro, mas não no RPG.
+
+### Inconsistências de regra
+- [ ] **Sanidade: "perder" ou "marcar"?** O texto usa as duas palavras. Pela mecânica (o descanso "remove os pontos", o crítico "reduz"), funciona como um marcador de estresse: marcar é ruim. Padronizar para "marcar".
+- [ ] **Nomes dos limiares:** a ficha usa Leve, Médio e Grave; as classes, Leve e Moderado. Escolher "Médio" ou "Moderado".
+- [ ] **Armadura Pesada:** "o limiar Moderado sobe de 20 para 25" só vale para Selista e Pactualista (o Soldado e o Canalizador começam em 24). Melhor escrever "+5 no limiar Moderado".
+- [ ] **Armadura Leve:** a tabela diz 2 pontos, uma linha solta diz 3.
+- [ ] **Crítico do Nazireu:** "11 ou 12 natural no dado de Fé" é crítico mesmo sem dados iguais? Deixar explícito.
+- [ ] **Passo Negro:** o dano é 6d6 por turno enquanto a cópia estiver presa? Ele pode tentar sair de novo?
+
+### Para conversar (teologia)
+- [ ] **Pactualista Celestial:** "pacto" com anjos "catalogados" e "invocar a atenção" de um anjo pode soar, para o leitor crente, como culto ou invocação de anjos, que a Escritura desaconselha (Cl 2:18; Ap 22:8-9). Uma saída que mantém a mecânica: o agente **ora a Deus**, e Ele envia o anjo, que serve ao agente por ordem divina, e não por um contrato. O nome poderia ser "Comissionado" ou "Guardado", em vez de "pacto".
+- [ ] **Selista:** "poderes emprestados de criaturas cósmicas e celestiais" pode ser lido do mesmo jeito. Os selos poderiam ser **leis da criação** que o estudo descobre, como a engenharia dos Construtos.
+- [ ] **Pactualista Demoníaco jogável:** cabe como opção de vilão ou NPC, ou como arco de queda e redenção (como o Paulo com o Coração de Sade). Vale decidir se fica disponível para jogadores.

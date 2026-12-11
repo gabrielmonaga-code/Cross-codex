@@ -41,18 +41,21 @@ Cada desperto tem um **portão primário** e um **portão secundário**.
 
 `[aberto]` A lista completa de portões. Os conhecidos são Controle e Mundo.
 
-## Caminhos
+## Caminhos (as classes)
 
-Vocações ou aptidões que um desperto pode manifestar:
+O RPG define os caminhos: **são as classes da CROSS**, classificadas pela **origem do poder**. Detalhes em [jogo/rpg/classes.md](../jogo/rpg/classes.md).
 
-| Caminho | O que se sabe |
-|---|---|
-| **Nazireu** | Aptidão física. Paulo é "fisicamente apto, mas não nazireu" |
-| **Selista** | Trabalha com selos (os papéis de Cello, os selos septágicos) |
-| **Antiquário** | Artefatos. Moizeis chefia a equipe |
-| **Passonegro** | Abre o espaço negativo. É o poder da Menina Cinza |
-| **Pactualista** | `[aberto]` |
-| **Espectromancia** | Distorce o espaço visual como espelho quebrado, cria cópias ópticas. Paulo usa contra o Esquadrão Corvux |
+| Classe | Origem do poder | Subclasses |
+|---|---|---|
+| **Soldado** | **Nenhuma**: treino, química e tecnologia | Técnico, Químico, Guardião |
+| **Selista** | **Estudo**: selos e rituais que emprestam poder de criaturas cósmicas e celestiais | Passo Negro, Onirista, Invocador |
+| **Pactualista** | **Pacto** com uma entidade ou artefato | Celestial, Demoníaco (proibido), Relicário |
+| **Canalizador** | **Força espiritual própria** | Andarilho, Lança, Nazireu |
+
+- **Nazireu** é uma subclasse do Canalizador: o voto troca os dons espirituais por força marcial e resistência. Por isso Paulo é "fisicamente apto, mas não nazireu".
+- **Passo Negro** (no livro, "Passonegro") é uma subclasse do Selista: com selos gravados no corpo, o agente cria uma cópia de si no espaço negativo. A **Menina Cinza** é diferente: o que o Passo Negro imita por ritual, ela é por natureza.
+- **Fora das classes:** a **Espectromancia** de Paulo (vem do Coroado) e os **antiquários** (talvez Relicários ou Soldados Técnicos `[aberto]`).
+- **Despertar e portões** (Controle, Mundo, portão duplo) ainda não aparecem no RPG. `[aberto: como os portões se relacionam com as classes?]`
 
 ## Selos e estigmas
 

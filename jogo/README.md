@@ -1,5 +1,7 @@
 # CROSS: o jogo de tabuleiro
 
+> Este é o **jogo de tabuleiro**. O **RPG de mesa** está em [rpg/](rpg/README.md).
+
 Jogo cooperativo de **caçadores (agentes) contra monstros e heresias**, numa mansão ou tabuleiro de **salas**. O que está abaixo foi reconstruído a partir das cartas. Tudo marcado como `[inferido]` precisa de confirmação.
 
 ## Componentes conhecidos

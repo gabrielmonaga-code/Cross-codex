@@ -41,6 +41,10 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 - [Cartas de comportamento](jogo/comportamento.md)
 - [Rito: o card game dentro do universo](jogo/rito.md)
 
+### RPG de mesa
+- [Visão geral](jogo/rpg/README.md): Dados da Dualidade, Fé e Pecado
+- [Sistema](jogo/rpg/sistema.md) · [Personagem](jogo/rpg/personagem.md) · [Classes](jogo/rpg/classes.md) · [Selos](jogo/rpg/selos.md) · [Equipamento](jogo/rpg/equipamento.md)
+
 ### Referência
 - [Glossário](glossario.md)
 - [Pendências e inconsistências](PENDENCIAS.md): **comece por aqui antes de escrever**
