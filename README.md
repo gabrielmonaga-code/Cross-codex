@@ -46,6 +46,7 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 - [Pendências e inconsistências](PENDENCIAS.md): **comece por aqui antes de escrever**
 
 ### Ferramentas
+- [CROSS em Campo: prompts dos agentes (OpenBot)](ferramentas/agentes-openbot.md): Roteirista-revisor, Diretor de Arte e Postador/leitor de comentários, versão atual
 - [Agentes da história interativa no Instagram](ferramentas/agentes-instagram.md): prompts do Roteirista, do Diretor de Arte e do Postador
 
 ---
