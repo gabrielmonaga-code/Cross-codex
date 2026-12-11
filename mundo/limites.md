@@ -26,3 +26,14 @@ A carta de regras que todo lugar, personagem, criatura e história da CROSS prec
 3. **Criaturas originais** são bem-vindas: os gnomos de jardim e as famílias do jogo de tabuleiro.
 
 **Teste rápido:** toda criatura nova precisa ter resposta para *"o que ela é, à luz da criação, da queda e da redenção?"*.
+
+## Suposições a confirmar
+
+Estes pontos ficaram sem resposta do autor. Adotei o caminho mais coerente com o material e com a missão:
+
+| Eixo | Suposição | Por quê |
+|---|---|---|
+| **Igreja** | A CROSS tem um **núcleo reformado** (Calvino e Lutero na galeria, *Post tenebras lux*), mas acolhe outras tradições cristãs, como Gregório e seu monastério ortodoxo | É o que o livro já mostra |
+| **Público** | **Crentes e não crentes ao mesmo tempo**: o crente se reconhece e é fortalecido; quem não crê entra pela aventura e não se sente pregado | Serve à missão de pregar a beleza do evangelho |
+| **Custo** | **Perdas reais**: gente boa morre (Zenith, o soldado do cap. 19), mas a vitória final é certa e nenhuma perda é sem sentido | O livro já tem isso; a esperança não precisa de um mundo sem custo |
+| **Humor** | **Bastante**, como o do Paulo e o da família de Hebrom, mas **nunca zombando do sagrado** | O humor é parte da voz do livro |
