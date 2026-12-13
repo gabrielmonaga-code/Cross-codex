@@ -33,21 +33,7 @@ Ninguém chamou a CROSS: o mundo não sabe que ela existe. A **sala de monitoram
 
 **Disfarce do Elias:** técnico da companhia de energia, vindo olhar o medidor.
 
-## Post 0: O briefing (texto dos slides)
-
-Um arquivo de missão da CROSS, em linguagem de dossiê. Apresenta a CROSS a quem nunca ouviu falar dela, explica o jogo e abre o caso.
-
-| Slide | Texto | Caracteres | Visual sugerido |
-|---|---|---|---|
-| 1 | ARQUIVO DE CAMPO 001. Acesso restrito. Se você está lendo isto, foi designado. | 78 | Capa de dossiê com o selo da CROSS em latão |
-| 2 | A CROSS existe há séculos. Caça o que não deveria existir e apaga os rastros. Você nunca ouviu falar dela. É assim que deve ser. | 128 | O portão de Hebrom, *Post tenebras lux* |
-| 3 | Há 23 dias, às 21h14, a mesma ligação sai de uma fazenda no interior de São Paulo. Uma senhora liga para a irmã e diz exatamente as mesmas palavras. | 148 | Sala de monitoramento: telas âmbar em molduras de latão, uma onda sonora destacada |
-| 4 | "Fiz bolo de fubá. O Bento contou aquela piada de novo. Domingo que vem você vem?" Mesmo tom. Mesmas pausas. Todos os dias. | 123 | Transcrição datilografada, 23 linhas idênticas |
-| 5 | Aurora Vasconcelos, 71 anos. Atestado de óbito emitido há 23 dias. A irmã esteve no enterro. E continua atendendo o telefone. | 125 | Ficha com a foto de Dona Aurora e o carimbo "FALECIDA" |
-| 6 | Medidor de energia da fazenda: o consumo desenha a mesma curva, minuto a minuto, todos os dias. Como se a casa vivesse sempre o mesmo dia. | 138 | Gráfico com 23 curvas idênticas sobrepostas |
-| 7 | Agente designado: Elias. Soldado, especialidade Técnico. Sem dons. Só ferramentas, coragem e fé. Disfarce: técnico da companhia de energia. | 139 | Ficha do agente, rosto em sombra |
-| 8 | Ele vai entrar sozinho. E vai precisar de você: a cada post, os comentários decidem o próximo passo do agente. | 110 | A maleta de latão aberta |
-| 9 | Ative as notificações. O caso começa no próximo post. Pergunta de abertura: o que Elias deve levar na maleta? Comente. | 118 | O selo da CROSS |
+**Não há post de briefing.** Essas informações entram na própria história, **na voz do Elias**: a série é narrada em primeira pessoa, como um relato de campo. A ligação entra no post 1; o medidor, no post 2, quando Elias faz a vistoria de fachada pela manhã.
 
 ## Os personagens `[proposta]`
 
@@ -82,8 +68,8 @@ Um arquivo de missão da CROSS, em linguagem de dossiê. Apresenta a CROSS a que
 
 | Post | O que acontece | Pergunta ao público |
 |---|---|---|
-| **1. A chegada** | O agente sai do carro na fazenda escura. Henrique o recebe. O jantar de domingo com a família feliz. Detalhes estranhos. Primeiro vislumbre na janela. O relógio bate meia-noite. | **"O que o agente deve escrever no braço antes de esquecer tudo?"** |
-| **2. O segundo domingo** | Ele acorda no carro, de manhã, com o braço anotado e sem lembrar de nada. A mesma família, o mesmo domingo. Algo sumiu da casa. Nina vê o reflexo também. | O que investigar: o quarto da mãe, o relógio, a Nina, o Henrique? |
+| **1. A chegada** | Elias se apresenta e conta o padrão da ligação. Chega à fazenda escura, disfarçado. Henrique o recebe. O jantar de domingo com a família feliz. Detalhes estranhos. Primeiro vislumbre na janela. O relógio bate meia-noite. | **"O que o agente deve escrever no braço antes de esquecer tudo?"** |
+| **2. O segundo domingo** | Ele acorda no carro, de manhã, com o braço anotado e sem lembrar de nada. Na vistoria de fachada, o medidor de energia mostra a mesma curva repetida. A mesma família, o mesmo domingo. Algo sumiu da casa. Nina vê o reflexo também. | O que investigar: o quarto da mãe, o relógio, a Nina, o Henrique? |
 | **3. O que some** | Os objetos que somem formam um padrão: tudo é sobre Dona Aurora. O agente acha a pista de que ela já morreu. Henrique fica nervoso. | Confrontar o Henrique ou seguir escondido? |
 | **4. O aliado** | **O twist.** Henrique, que parecia ajudar, fez o acordo na madrugada em que a mãe morreu. Ele só ajudava Elias porque o loop está falhando: queria que consertasse, não que acabasse com ele. | O que o agente faz com a verdade: contar à família, pressionar o Henrique, ir direto à criatura? |
 | **5. A lanterna** | O agente monta o gadget: a lanterna de latão com lente de espelho revela no ar o que só os reflexos mostravam. **Todos veem o Hóspede na cadeira.** | Como convencer o Henrique a encerrar o acordo? |
@@ -104,16 +90,16 @@ Um arquivo de missão da CROSS, em linguagem de dossiê. Apresenta a CROSS a que
 
 ## Post 1: A chegada (texto dos slides)
 
-Máximo de 180 caracteres por slide (todos conferidos).
+Narrado por Elias, em primeira pessoa. Máximo de 180 caracteres por slide (todos conferidos).
 
 | Slide | Texto | Caracteres | Imagem |
 |---|---|---|---|
-| 1 | Quarta-feira, 22h47. Fazenda Boa Vista. Elias desce do carro com o uniforme da companhia de energia. Ninguém desconfia de quem vem olhar o medidor. | 147 | Agente saindo do carro (prompt pronto) |
-| 2 | Henrique abre a porta antes da batida. Olheiras fundas. "Medidor? Domingo à noite?" Ele olha para a estrada, depois para Elias. "Entra. Estão jantando." | 152 | Henrique na porta, luz quente atrás dele |
-| 3 | Na mesa, risadas. Seu Bento conta uma piada. Lívia revira os olhos. A pequena Nina balança as pernas. E na cabeceira, sorrindo, Dona Aurora serve o feijão. | 155 | A mesa do jantar, plano aberto (**a imagem que se repete em todo post**, para o jogo dos sete erros) |
-| 4 | Elias se senta. A piada de Seu Bento é boa, e ele ri. Então Seu Bento conta de novo, palavra por palavra. Ninguém estranha. Só a Nina olha para Elias. | 150 | Close da Nina olhando para o agente |
-| 5 | Elias ergue o copo. No reflexo do vidro, a cadeira da cabeceira não tem Dona Aurora. Tem outra coisa. Alta. Quieta. Olhando para ele. | 133 | Close no copo; no reflexo, o vulto (forma vaga até o autor desenhar o Hóspede) |
-| 6 | Ele baixa o copo. Só a senhora sorridente, servindo mais arroz. Do outro lado da mesa, Henrique está pálido. "Você viu, não viu?" | 129 | Dona Aurora sorrindo, normal demais |
-| 7 | "Toda meia-noite começa tudo de novo", sussurra Henrique. "E toda vez alguma coisa some da casa." O relógio da sala marca 23h58. | 128 | O relógio de parede |
-| 8 | Henrique agarra o braço dele. "Não sei quem você é. Mas vai esquecer, eu já vi. Só fica o que está na pele." Elias destampa a caneta. 23h59. | 140 | A mão do agente com a caneta sobre o antebraço |
-| 9 | O que Elias deve escrever no braço antes da meia-noite? Comente. As notas mais votadas vão estar no braço dele no próximo episódio. | 131 | O antebraço em branco, a caneta pronta |
+| 1 | Meu nome é Elias. Trabalho para uma organização de que você nunca ouviu falar. A CROSS caça o que não deveria existir. Hoje, me mandaram para o interior. | 153 | Elias saindo do carro, rosto em sombra (prompt pronto) |
+| 2 | Há 23 dias, às 21h14, uma senhora liga para a irmã e repete as mesmas palavras. Mesmo tom. Mesmas pausas. O problema: a irmã esteve no enterro dela. | 148 | A sala de monitoramento: telas âmbar em molduras de latão, uma onda sonora destacada |
+| 3 | Quarta-feira, 22h47. Fazenda Boa Vista. Visto o uniforme da companhia de energia. Ninguém desconfia de quem vem olhar o medidor. | 128 | A porteira e a casa com uma janela acesa, Elias de uniforme |
+| 4 | O filho, Henrique, abre antes de eu bater. "Medidor? Domingo à noite?" Domingo. Lá fora é quarta. Ele me deixa entrar. "Estão jantando." | 136 | Henrique na porta, luz quente atrás dele |
+| 5 | Na mesa, risadas. O pai conta uma piada. A neta balança as pernas. E na cabeceira, servindo feijão, está Dona Aurora. A mulher do atestado de óbito. | 148 | A mesa do jantar, plano aberto (**a imagem que se repete em todo post**, para o jogo dos sete erros) |
+| 6 | O pai conta a piada de novo, palavra por palavra. Ninguém estranha. Ergo o copo. No reflexo, a cadeira da cabeceira tem outra coisa. Olhando para mim. | 150 | Close no copo; no reflexo, o vulto na cabeceira (forma vaga até o autor desenhar o Hóspede) |
+| 7 | Baixo o copo. Só a senhora, sorrindo. Henrique, pálido: "Você viu. À meia-noite tudo recomeça. E toda vez alguma coisa some da casa." 23h58. | 140 | Henrique pálido; ao fundo, o relógio de parede marcando 23h58 |
+| 8 | Ele agarra meu braço. "Você vai esquecer. Eu já vi. Só fica o que está na pele." Destampo a caneta. Tenho um minuto. | 116 | A mão do Elias com a caneta sobre o antebraço |
+| 9 | O que eu devo escrever no braço antes da meia-noite? Comente. As notas mais votadas vão estar na minha pele no próximo episódio. | 128 | O antebraço em branco, a caneta pronta |
