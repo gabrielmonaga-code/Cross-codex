@@ -26,14 +26,19 @@ Um agente sem poderes chega a uma fazenda onde a família vive o mesmo domingo s
 
 Ninguém chamou a CROSS: o mundo não sabe que ela existe. A **sala de monitoramento de Hebrom** vigia as redes de telefone e de energia, e encontrou dois padrões:
 
-- **A ligação:** há 23 dias, às 21h14, a mesma ligação sai da fazenda. Dona Aurora liga para a irmã em Campinas e diz exatamente as mesmas palavras. A irmã esteve no enterro dela.
+- **A ligação:** há 23 dias, às 21h14, a mesma ligação sai da fazenda. Elias ouviu a gravação antes de ir. Dona Aurora liga para a irmã em Campinas e diz exatamente as mesmas palavras. A irmã esteve no enterro dela.
 - **O medidor:** o consumo de energia da fazenda desenha a mesma curva, minuto a minuto, todos os dias.
 
 **Fora da fazenda, o tempo passa normalmente.** Cada dia lá fora é um loop do mesmo domingo lá dentro. Elias chega numa **quarta-feira**, e Henrique estranha uma visita "num domingo à noite".
 
 **Disfarce do Elias:** técnico da companhia de energia, vindo olhar o medidor.
 
-**Não há post de briefing.** Essas informações entram na própria história, **na voz do Elias**: a série é narrada em primeira pessoa, como um relato de campo. A ligação entra no post 1; o medidor, no post 2, quando Elias faz a vistoria de fachada pela manhã.
+**Não há post de briefing.** As informações entram no meio da história, **na voz do Elias**, narrada em primeira pessoa como um relato de campo.
+
+**A CROSS nunca é nomeada.** Ela aparece só no **símbolo**: o selo na maleta, no forro do casaco, no pino escondido sob o uniforme. Fica implícito que existe uma organização por trás ("ouvi a gravação antes de vir"), e o público atento começa a juntar as peças.
+
+- **A ligação** entra no post 1 *dentro da cena*: às 21h14, Dona Aurora se levanta e telefona para a irmã, e Elias reconhece a frase da gravação.
+- **O medidor** entra no post 2, quando Elias faz a vistoria de fachada pela manhã.
 
 ## Os personagens `[proposta]`
 
@@ -68,7 +73,7 @@ Ninguém chamou a CROSS: o mundo não sabe que ela existe. A **sala de monitoram
 
 | Post | O que acontece | Pergunta ao público |
 |---|---|---|
-| **1. A chegada** | Elias se apresenta e conta o padrão da ligação. Chega à fazenda escura, disfarçado. Henrique o recebe. O jantar de domingo com a família feliz. Detalhes estranhos. Primeiro vislumbre na janela. O relógio bate meia-noite. | **"O que o agente deve escrever no braço antes de esquecer tudo?"** |
+| **1. A chegada** | Elias chega à fazenda escura, disfarçado. Henrique o recebe. No jantar, Dona Aurora faz a ligação das 21h14, e Elias reconhece a frase. O jantar de domingo com a família feliz. Detalhes estranhos. Primeiro vislumbre na janela. O relógio bate meia-noite. | **"O que o agente deve escrever no braço antes de esquecer tudo?"** |
 | **2. O segundo domingo** | Ele acorda no carro, de manhã, com o braço anotado e sem lembrar de nada. Na vistoria de fachada, o medidor de energia mostra a mesma curva repetida. A mesma família, o mesmo domingo. Algo sumiu da casa. Nina vê o reflexo também. | O que investigar: o quarto da mãe, o relógio, a Nina, o Henrique? |
 | **3. O que some** | Os objetos que somem formam um padrão: tudo é sobre Dona Aurora. O agente acha a pista de que ela já morreu. Henrique fica nervoso. | Confrontar o Henrique ou seguir escondido? |
 | **4. O aliado** | **O twist.** Henrique, que parecia ajudar, fez o acordo na madrugada em que a mãe morreu. Ele só ajudava Elias porque o loop está falhando: queria que consertasse, não que acabasse com ele. | O que o agente faz com a verdade: contar à família, pressionar o Henrique, ir direto à criatura? |
@@ -90,16 +95,16 @@ Ninguém chamou a CROSS: o mundo não sabe que ela existe. A **sala de monitoram
 
 ## Post 1: A chegada (texto dos slides)
 
-Narrado por Elias, em primeira pessoa. Máximo de 180 caracteres por slide (todos conferidos).
+Narrado por Elias, em primeira pessoa. A CROSS não é nomeada: só o símbolo aparece nas imagens. Máximo de 180 caracteres por slide (todos conferidos).
 
 | Slide | Texto | Caracteres | Imagem |
 |---|---|---|---|
-| 1 | Meu nome é Elias. Trabalho para uma organização de que você nunca ouviu falar. A CROSS caça o que não deveria existir. Hoje, me mandaram para o interior. | 153 | Elias saindo do carro, rosto em sombra (prompt pronto) |
-| 2 | Há 23 dias, às 21h14, uma senhora liga para a irmã e repete as mesmas palavras. Mesmo tom. Mesmas pausas. O problema: a irmã esteve no enterro dela. | 148 | A sala de monitoramento: telas âmbar em molduras de latão, uma onda sonora destacada |
-| 3 | Quarta-feira, 22h47. Fazenda Boa Vista. Visto o uniforme da companhia de energia. Ninguém desconfia de quem vem olhar o medidor. | 128 | A porteira e a casa com uma janela acesa, Elias de uniforme |
-| 4 | O filho, Henrique, abre antes de eu bater. "Medidor? Domingo à noite?" Domingo. Lá fora é quarta. Ele me deixa entrar. "Estão jantando." | 136 | Henrique na porta, luz quente atrás dele |
-| 5 | Na mesa, risadas. O pai conta uma piada. A neta balança as pernas. E na cabeceira, servindo feijão, está Dona Aurora. A mulher do atestado de óbito. | 148 | A mesa do jantar, plano aberto (**a imagem que se repete em todo post**, para o jogo dos sete erros) |
-| 6 | O pai conta a piada de novo, palavra por palavra. Ninguém estranha. Ergo o copo. No reflexo, a cadeira da cabeceira tem outra coisa. Olhando para mim. | 150 | Close no copo; no reflexo, o vulto na cabeceira (forma vaga até o autor desenhar o Hóspede) |
-| 7 | Baixo o copo. Só a senhora, sorrindo. Henrique, pálido: "Você viu. À meia-noite tudo recomeça. E toda vez alguma coisa some da casa." 23h58. | 140 | Henrique pálido; ao fundo, o relógio de parede marcando 23h58 |
-| 8 | Ele agarra meu braço. "Você vai esquecer. Eu já vi. Só fica o que está na pele." Destampo a caneta. Tenho um minuto. | 116 | A mão do Elias com a caneta sobre o antebraço |
-| 9 | O que eu devo escrever no braço antes da meia-noite? Comente. As notas mais votadas vão estar na minha pele no próximo episódio. | 128 | O antebraço em branco, a caneta pronta |
+| 1 | Quarta-feira, 20h52. A estrada de terra termina numa porteira aberta. Visto o uniforme da companhia de energia. Ninguém desconfia de quem vem olhar o medidor. | 158 | Elias saindo do carro, rosto em sombra; o **selo da CROSS** gravado no latão da maleta (prompt pronto, acrescentar o selo) |
+| 2 | Henrique abre antes de eu bater. "Medidor? Domingo à noite?" Domingo. Lá fora é quarta. Ele olha para a estrada atrás de mim. "Entra. Estão jantando." | 150 | Henrique na porta, luz quente atrás dele |
+| 3 | Risadas na mesa. O pai conta uma piada. A neta balança as pernas. Na cabeceira, uma senhora serve feijão para todos. Dona Aurora. | 129 | A mesa do jantar, plano aberto (**a imagem que se repete em todo post**, para o jogo dos sete erros) |
+| 4 | O pai conta a piada de novo, palavra por palavra. Ninguém estranha. Só a neta olha para mim, como se esperasse que eu dissesse alguma coisa. | 140 | Close da neta olhando para o agente |
+| 5 | 21h14. Dona Aurora se levanta e pega o telefone. "Fiz bolo de fubá. O Bento contou aquela piada de novo. Domingo que vem você vem?" | 131 | Dona Aurora de pé, ao telefone de parede, de costas para a mesa; o relógio marca 21h14 |
+| 6 | Conheço essa frase. Ouvi a gravação 23 vezes antes de vir. A irmã atende todos os dias. E esteve no enterro dela há 23 dias. | 124 | Close do Elias; por um instante, a gola do uniforme mostra o pino com o selo da CROSS |
+| 7 | Ela volta para a mesa. Ergo o copo. No reflexo, quem senta na cabeceira não é Dona Aurora. É outra coisa. Alta. Quieta. Olhando para mim. | 137 | Close no copo; no reflexo, o vulto na cabeceira (forma vaga até o autor desenhar o Hóspede) |
+| 8 | Henrique, pálido: "Você viu. À meia-noite tudo recomeça, e você vai esquecer. Só fica o que está na pele." O relógio marca 23h59. Destampo a caneta. | 148 | Henrique pálido segurando o braço do Elias; ao fundo, o relógio marcando 23h59 |
+| 9 | O que eu devo escrever no braço antes da meia-noite? Comente. As notas mais votadas vão estar na minha pele no próximo episódio. | 128 | O antebraço em branco, a caneta destampada |
