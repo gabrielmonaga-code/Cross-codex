@@ -17,7 +17,8 @@ Lista de decisões abertas e contradições encontradas no material. Marque `[x]
 - [ ] **Ian morre?** O outline antigo tem "ao matar Ian"; o revisado não. Confirmar que Ian vive.
 - [ ] **"Paulo mata a filha de Marcello"** e "Paulo mata um homem pequeno da CROSS" (p. 98): este segundo homem continua no revisado?
 - [ ] **Nicodemus "Nico" e Nic.** Coincidência? Se não for, é um gancho ótimo.
-- [ ] **O ano dos gnomos:** "começou lá nos anos xxx".
+- [x] ~~O ano dos gnomos~~: o ano do filme da Branca de Neve (ver [gnomos](mundo/criaturas/gnomos.md)).
+- [ ] **Gnomo: Floral ou Construto arcano?** O autor diz que é provavelmente Floral; a carta do jogo mostra o gnomo como Construto arcano. Trocar a arte da carta ou criar outro Construto arcano (as rochas que andam, por exemplo).
 - [ ] **Notas soltas no meio da prosa** que precisam virar cena: *"descrever a menina"* (p. 29), *"explicar isso melhor"* (p. 67), *"Botar uma cena a mais aqui nessa vibe"* (p. 64), *"oração do que eu escrevi no whatsapp"* (p. 82), *"pós com alguma delas na cama tals"* (p. 64).
 
 ## Mundo: nomes e grafias

@@ -19,6 +19,7 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 - [A CROSS](mundo/cross.md): a organização, a Fortaleza de Hebrom e as Casas nobres
 - [Lugares](mundo/lugares.md): São Paulo, a Boate Madame, Hebrom
 - [Bestiário](mundo/bestiario.md): famílias de criaturas e o que as combate
+  - [Gnomos](mundo/criaturas/gnomos.md): o olhar que multiplica
 
 ### Personagens
 - [Protagonistas](personagens/protagonistas.md): Paulo/Nic e a Menina Cinza
@@ -51,6 +52,7 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 
 ### História interativa (Instagram)
 - [Caso 01: O Último Domingo](historia-interativa/caso-01-o-ultimo-domingo.md)
+- [Caso 02: Gnomos](historia-interativa/caso-02-gnomos.md) (em construção)
 
 ### Ferramentas
 - [CROSS em Campo: prompts dos agentes (OpenBot)](ferramentas/agentes-openbot.md): Roteirista-revisor, Diretor de Arte e Postador/leitor de comentários, versão atual

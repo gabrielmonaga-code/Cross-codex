@@ -56,7 +56,7 @@ O bestiário se organiza em **famílias**, cada uma com **três subtipos** (a me
 | Criatura | Família `[inferida]` | Notas |
 |---|---|---|
 | **A Madame** | Bestial (Hedonilatria) | Dois metros, procedimentos estéticos que não escondem o inumano, olhos de tubarão, corre de quatro, entra por dutos. Sobrevive a fogo e selos |
-| **Gnomos de jardim** | Construto arcano | Uma praga: se duplicam e se disfarçam de gnomos. Começou nos anos `[xxx]`, talvez ligada ao lançamento da *Branca de Neve*: "alguém comprou uma merda amaldiçoada". "Se vir um, grita." |
+| **Gnomos** | Floral? `[a definir]` | **Não são gnomos**: imitam a forma do gnomo de jardim. Quando você olha para um, ele se replica fora do seu campo de visão. Alusão à ansiedade. Praga popularizada no ano do filme da Branca de Neve. Ficha completa em [criaturas/gnomos.md](criaturas/gnomos.md) |
 | **Homens-cão** | `[?]` | "Filhos" da Madame, de roupa masoquista. Atacam desesperados para comer no Jantar |
 | **Os capangas do Leilão** | Humanos modificados? | Um homem-sapo de 170 kg, coberto de piercings, e um magro demais |
 | **A coisa na jaula de Hebrom** | `[?]` | Rosna sob um pano pesado |
