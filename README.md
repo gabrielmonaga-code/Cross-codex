@@ -13,6 +13,7 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 ### Mundo
 - [Limites e alcance](mundo/limites.md): **a missão e as regras do mundo. Leia antes de criar qualquer coisa**
 - [Tese e tom](mundo/tese-e-tom.md): do que a CROSS fala e como ela soa
+- [Domínios, Estados e Counters](mundo/dominios-estados-counters.md): **documento oficial v1.1**, a classificação de toda a Criação (5 Domínios, 3 Estados, 15 Counters)
 - [Cosmologia](mundo/cosmologia.md): Glória, espaço negativo, portões, despertar, caminhos
 - [As Heresias](mundo/heresias.md): o triângulo Teoritmos, Vetignose e Hedonilatria
 - [Tecnologia](mundo/tecnologia.md): os Construtos, feitos e vivos, e a tecnologia nascida deles
