@@ -4,6 +4,10 @@ Evolução do [documento oficial v1.1](dominios-estados-counters.md), discutida 
 
 > Seis Domínios. Três Estados. Três Condições. Uma só Criação.
 
+![Círculo dos Seres Viventes](../assets/circulo-dos-seres-viventes.png)
+
+O diagrama oficial se chama **Círculo dos Seres Viventes** ([SVG](../assets/circulo-dos-seres-viventes.svg)).
+
 ## O que muda em relação ao v1.1
 
 1. **Um sexto Domínio: Elemental.** A criação visível e sem vida não tinha lugar.

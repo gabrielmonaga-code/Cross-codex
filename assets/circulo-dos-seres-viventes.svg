@@ -1,0 +1,174 @@
+<svg width="1120" height="1120" viewBox="0 0 1120 1120" role="img" aria-label="Círculo dos Seres Viventes: rosácea com seis Domínios em pétalas, três anéis de Estados e o Criador no centro">
+<defs>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFF6D6"></stop><stop offset="55%" stop-color="#F0D27E"></stop><stop offset="100%" stop-color="#C49A45"></stop></radialGradient>
+<radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="60%" stop-color="#F3EAD3" stop-opacity="0"></stop><stop offset="100%" stop-color="#E8D9AE" stop-opacity="0.9"></stop></radialGradient>
+<linearGradient id="iri" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"></stop><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0"></stop><stop offset="100%" stop-color="#9FC3D9" stop-opacity="0.18"></stop></linearGradient>
+<path id="arc0" d="M581.9 142.6 A418 418 0 0 1 910.6 332.3"></path>
+<path id="arc1" d="M932.4 370.2 A418 418 0 0 1 932.4 749.8"></path>
+<path id="arc2" d="M582.6 991.4 A432 432 0 0 0 922.3 795.3"></path>
+<path id="arc3" d="M197.7 795.3 A432 432 0 0 0 537.4 991.4"></path>
+<path id="arc4" d="M187.6 749.8 A418 418 0 0 1 187.6 370.2"></path>
+<path id="arc5" d="M209.4 332.3 A418 418 0 0 1 538.1 142.6"></path>
+</defs>
+<circle cx="560" cy="560" r="548" fill="url(#halo)"></circle>
+<circle cx="560" cy="560" r="446" fill="#C49A45" stroke="#2A2218" stroke-width="4"></circle>
+<circle cx="560" cy="560" r="438" fill="none" stroke="#E2C37A" stroke-width="2"></circle>
+<circle cx="560" cy="560" r="396" fill="#2A2218"></circle>
+<path d="M562.5 439.0 L564.4 351.0 A209 209 0 0 1 738.8 451.7 L663.5 497.3 A121 121 0 0 0 562.5 439.0 Z" fill="#CDB08E"></path>
+<text x="642.5" y="417.1" transform="rotate(30.0 642.5 417.1)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#1F1C14">PREDATÓRIO</text>
+<path d="M564.5 345.0 L566.3 257.1 A303 303 0 0 1 819.2 403.0 L743.9 448.6 A215 215 0 0 0 564.5 345.0 Z" fill="#94591C"></path>
+<path d="M564.5 345.0 L566.3 257.1 A303 303 0 0 1 819.2 403.0 L743.9 448.6 A215 215 0 0 0 564.5 345.0 Z" fill="url(#iri)"></path>
+<text x="689.5" y="335.7" transform="rotate(30.0 689.5 335.7)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">MÍSTICO</text>
+<path d="M566.5 251.1 L568.1 171.1 A389 389 0 0 1 892.7 358.5 L824.3 399.9 A309 309 0 0 0 566.5 251.1 Z" fill="#6B4419"></path>
+<circle cx="607.6" cy="183.0" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="681.2" cy="199.8" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="750.0" cy="230.9" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="811.3" cy="275.0" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="862.7" cy="330.3" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<text x="734.5" y="257.8" transform="rotate(30.0 734.5 257.8)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">DOMÉSTICO</text>
+<text font-family="Italiana, serif" font-size="34" letter-spacing="6" fill="#1F1C14"><textPath href="#arc0" startOffset="50%" text-anchor="middle">BESTIAL</textPath></text>
+<path d="M666.0 501.7 L743.1 459.3 A209 209 0 0 1 743.1 660.7 L666.0 618.3 A121 121 0 0 0 666.0 501.7 Z" fill="#C3AB92"></path>
+<text x="725.0" y="560.0" transform="rotate(90.0 725.0 560.0)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#1F1C14">PRIMORDIAL</text>
+<path d="M748.4 456.4 L825.5 414.0 A303 303 0 0 1 825.5 706.0 L748.4 663.6 A215 215 0 0 0 748.4 456.4 Z" fill="#7E4F24"></path>
+<path d="M748.4 456.4 L825.5 414.0 A303 303 0 0 1 825.5 706.0 L748.4 663.6 A215 215 0 0 0 748.4 456.4 Z" fill="url(#iri)"></path>
+<text x="819.0" y="560.0" transform="rotate(90.0 819.0 560.0)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">MALDITO</text>
+<path d="M830.8 411.1 L900.9 372.6 A389 389 0 0 1 900.9 747.4 L830.8 708.9 A309 309 0 0 0 830.8 411.1 Z" fill="#5D3D1E"></path>
+<circle cx="910.3" cy="412.7" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="932.5" cy="484.9" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="940.0" cy="560.0" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="932.5" cy="635.1" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="910.3" cy="707.3" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<text x="909.0" y="560.0" transform="rotate(90.0 909.0 560.0)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">ENGENHO</text>
+<text font-family="Italiana, serif" font-size="34" letter-spacing="6" fill="#1F1C14"><textPath href="#arc1" startOffset="50%" text-anchor="middle">CONSTRUTO</textPath></text>
+<path d="M663.5 622.7 L738.8 668.3 A209 209 0 0 1 564.4 769.0 L562.5 681.0 A121 121 0 0 0 663.5 622.7 Z" fill="#9FA9B9"></path>
+<text x="642.5" y="702.9" transform="rotate(-30.0 642.5 702.9)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#1F1C14">ECOANTE</text>
+<path d="M743.9 671.4 L819.2 717.0 A303 303 0 0 1 566.3 862.9 L564.5 775.0 A215 215 0 0 0 743.9 671.4 Z" fill="#2E4A7A"></path>
+<path d="M743.9 671.4 L819.2 717.0 A303 303 0 0 1 566.3 862.9 L564.5 775.0 A215 215 0 0 0 743.9 671.4 Z" fill="url(#iri)"></path>
+<text x="689.5" y="784.3" transform="rotate(-30.0 689.5 784.3)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">ESPECTRAL</text>
+<path d="M824.3 720.1 L892.7 761.5 A389 389 0 0 1 568.1 948.9 L566.5 868.9 A309 309 0 0 0 824.3 720.1 Z" fill="#293A56"></path>
+<circle cx="862.7" cy="789.7" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="811.3" cy="845.0" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="750.0" cy="889.1" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="681.2" cy="920.2" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="607.6" cy="937.0" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<text x="734.5" y="862.2" transform="rotate(-30.0 734.5 862.2)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">ARTIFICIAL</text>
+<text font-family="Italiana, serif" font-size="34" letter-spacing="6" fill="#1F1C14"><textPath href="#arc2" startOffset="50%" text-anchor="middle">ETÉREO</textPath></text>
+<path d="M557.5 681.0 L555.6 769.0 A209 209 0 0 1 381.2 668.3 L456.5 622.7 A121 121 0 0 0 557.5 681.0 Z" fill="#AEB899"></path>
+<text x="477.5" y="702.9" transform="rotate(30.0 477.5 702.9)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#1F1C14">ANCESTRAL</text>
+<path d="M555.5 775.0 L553.7 862.9 A303 303 0 0 1 300.8 717.0 L376.1 671.4 A215 215 0 0 0 555.5 775.0 Z" fill="#4F6B34"></path>
+<path d="M555.5 775.0 L553.7 862.9 A303 303 0 0 1 300.8 717.0 L376.1 671.4 A215 215 0 0 0 555.5 775.0 Z" fill="url(#iri)"></path>
+<text x="430.5" y="784.3" transform="rotate(30.0 430.5 784.3)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">FÚNGICO</text>
+<path d="M553.5 868.9 L551.9 948.9 A389 389 0 0 1 227.3 761.5 L295.7 720.1 A309 309 0 0 0 553.5 868.9 Z" fill="#3E4F29"></path>
+<circle cx="512.4" cy="937.0" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="438.8" cy="920.2" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="370.0" cy="889.1" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="308.7" cy="845.0" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="257.3" cy="789.7" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<text x="385.5" y="862.2" transform="rotate(30.0 385.5 862.2)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">CULTIVADO</text>
+<text font-family="Italiana, serif" font-size="34" letter-spacing="6" fill="#1F1C14"><textPath href="#arc3" startOffset="50%" text-anchor="middle">FLORAL</textPath></text>
+<path d="M454.0 618.3 L376.9 660.7 A209 209 0 0 1 376.9 459.3 L454.0 501.7 A121 121 0 0 0 454.0 618.3 Z" fill="#DDCA9E"></path>
+<text x="395.0" y="560.0" transform="rotate(270.0 395.0 560.0)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#1F1C14">OCULTISTA</text>
+<path d="M371.6 663.6 L294.5 706.0 A303 303 0 0 1 294.5 414.0 L371.6 456.4 A215 215 0 0 0 371.6 663.6 Z" fill="#B8923F"></path>
+<path d="M371.6 663.6 L294.5 706.0 A303 303 0 0 1 294.5 414.0 L371.6 456.4 A215 215 0 0 0 371.6 663.6 Z" fill="url(#iri)"></path>
+<text x="301.0" y="560.0" transform="rotate(270.0 301.0 560.0)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#1F1C14">GNÓSTICO</text>
+<path d="M289.2 708.9 L219.1 747.4 A389 389 0 0 1 219.1 372.6 L289.2 411.1 A309 309 0 0 0 289.2 708.9 Z" fill="#826930"></path>
+<circle cx="209.7" cy="707.3" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="187.5" cy="635.1" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="180.0" cy="560.0" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="187.5" cy="484.9" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="209.7" cy="412.7" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<text x="211.0" y="560.0" transform="rotate(270.0 211.0 560.0)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">TEÓRICO</text>
+<text font-family="Italiana, serif" font-size="34" letter-spacing="6" fill="#1F1C14"><textPath href="#arc4" startOffset="50%" text-anchor="middle">SAPIENTE</textPath></text>
+<path d="M456.5 497.3 L381.2 451.7 A209 209 0 0 1 555.6 351.0 L557.5 439.0 A121 121 0 0 0 456.5 497.3 Z" fill="#9FB5AD"></path>
+<text x="477.5" y="417.1" transform="rotate(330.0 477.5 417.1)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#1F1C14">TELÚRICO</text>
+<path d="M376.1 448.6 L300.8 403.0 A303 303 0 0 1 553.7 257.1 L555.5 345.0 A215 215 0 0 0 376.1 448.6 Z" fill="#2F6460"></path>
+<path d="M376.1 448.6 L300.8 403.0 A303 303 0 0 1 553.7 257.1 L555.5 345.0 A215 215 0 0 0 376.1 448.6 Z" fill="url(#iri)"></path>
+<text x="430.5" y="335.7" transform="rotate(330.0 430.5 335.7)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">CÓSMICO</text>
+<path d="M295.7 399.9 L227.3 358.5 A389 389 0 0 1 551.9 171.1 L553.5 251.1 A309 309 0 0 0 295.7 399.9 Z" fill="#294B45"></path>
+<circle cx="257.3" cy="330.3" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="308.7" cy="275.0" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="370.0" cy="230.9" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="438.8" cy="199.8" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<circle cx="512.4" cy="183.0" r="3" fill="#E2C37A" stroke="#2A2218" stroke-width="1"></circle>
+<text x="385.5" y="257.8" transform="rotate(330.0 385.5 257.8)" text-anchor="middle" dominant-baseline="middle" font-family="Josefin Sans, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#FBF7EC">ALQUÍMICO</text>
+<text font-family="Italiana, serif" font-size="34" letter-spacing="6" fill="#1F1C14"><textPath href="#arc5" startOffset="50%" text-anchor="middle">ELEMENTAL</textPath></text>
+<line x1="560.0" y1="442.0" x2="560.0" y2="114.0" stroke="#2A2218" stroke-width="5"></line>
+<line x1="662.2" y1="501.0" x2="946.2" y2="337.0" stroke="#2A2218" stroke-width="5"></line>
+<line x1="662.2" y1="619.0" x2="946.2" y2="783.0" stroke="#2A2218" stroke-width="5"></line>
+<line x1="560.0" y1="678.0" x2="560.0" y2="1006.0" stroke="#2A2218" stroke-width="5"></line>
+<line x1="457.8" y1="619.0" x2="173.8" y2="783.0" stroke="#2A2218" stroke-width="5"></line>
+<line x1="457.8" y1="501.0" x2="173.8" y2="337.0" stroke="#2A2218" stroke-width="5"></line>
+<circle cx="560" cy="560" r="212" fill="none" stroke="#2A2218" stroke-width="5"></circle>
+<circle cx="560" cy="560" r="212" fill="none" stroke="#C49A45" stroke-width="1.5"></circle>
+<circle cx="560" cy="560" r="306" fill="none" stroke="#2A2218" stroke-width="5"></circle>
+<circle cx="560" cy="560" r="306" fill="none" stroke="#C49A45" stroke-width="1.5"></circle>
+<circle cx="560" cy="560" r="120" fill="#2A2218"></circle>
+<circle cx="560" cy="560" r="114" fill="url(#glow)"></circle>
+<line x1="594.0" y1="560.0" x2="670.0" y2="560.0" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="593.7" y1="564.4" x2="647.2" y2="571.5" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="592.8" y1="568.8" x2="666.3" y2="588.5" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="591.4" y1="573.0" x2="641.3" y2="593.7" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="589.4" y1="577.0" x2="655.3" y2="615.0" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="587.0" y1="580.7" x2="629.8" y2="613.6" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="584.0" y1="584.0" x2="637.8" y2="637.8" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="580.7" y1="587.0" x2="613.6" y2="629.8" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="577.0" y1="589.4" x2="615.0" y2="655.3" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="573.0" y1="591.4" x2="593.7" y2="641.3" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="568.8" y1="592.8" x2="588.5" y2="666.3" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="564.4" y1="593.7" x2="571.5" y2="647.2" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="560.0" y1="594.0" x2="560.0" y2="670.0" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="555.6" y1="593.7" x2="548.5" y2="647.2" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="551.2" y1="592.8" x2="531.5" y2="666.3" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="547.0" y1="591.4" x2="526.3" y2="641.3" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="543.0" y1="589.4" x2="505.0" y2="655.3" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="539.3" y1="587.0" x2="506.4" y2="629.8" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="536.0" y1="584.0" x2="482.2" y2="637.8" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="533.0" y1="580.7" x2="490.2" y2="613.6" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="530.6" y1="577.0" x2="464.7" y2="615.0" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="528.6" y1="573.0" x2="478.7" y2="593.7" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="527.2" y1="568.8" x2="453.7" y2="588.5" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="526.3" y1="564.4" x2="472.8" y2="571.5" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="526.0" y1="560.0" x2="450.0" y2="560.0" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="526.3" y1="555.6" x2="472.8" y2="548.5" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="527.2" y1="551.2" x2="453.7" y2="531.5" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="528.6" y1="547.0" x2="478.7" y2="526.3" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="530.6" y1="543.0" x2="464.7" y2="505.0" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="533.0" y1="539.3" x2="490.2" y2="506.4" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="536.0" y1="536.0" x2="482.2" y2="482.2" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="539.3" y1="533.0" x2="506.4" y2="490.2" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="543.0" y1="530.6" x2="505.0" y2="464.7" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="547.0" y1="528.6" x2="526.3" y2="478.7" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="551.2" y1="527.2" x2="531.5" y2="453.7" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="555.6" y1="526.3" x2="548.5" y2="472.8" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="560.0" y1="526.0" x2="560.0" y2="450.0" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="564.4" y1="526.3" x2="571.5" y2="472.8" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="568.8" y1="527.2" x2="588.5" y2="453.7" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="573.0" y1="528.6" x2="593.7" y2="478.7" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="577.0" y1="530.6" x2="615.0" y2="464.7" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="580.7" y1="533.0" x2="613.6" y2="490.2" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="584.0" y1="536.0" x2="637.8" y2="482.2" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="587.0" y1="539.3" x2="629.8" y2="506.4" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="589.4" y1="543.0" x2="655.3" y2="505.0" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="591.4" y1="547.0" x2="641.3" y2="526.3" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<line x1="592.8" y1="551.2" x2="666.3" y2="531.5" stroke="#FFF8E2" stroke-width="2" opacity="0.9"></line>
+<line x1="593.7" y1="555.6" x2="647.2" y2="548.5" stroke="#FFF8E2" stroke-width="1.2" opacity="0.9"></line>
+<path d="M551 504 h18 v38 h30 v18 h-30 v56 h-18 v-56 h-30 v-18 h30 z" fill="#FFFDF5" stroke="#C49A45" stroke-width="2"></path>
+<circle cx="806.0" cy="133.9" r="50" fill="#94591C" stroke="#2A2218" stroke-width="5"></circle>
+<circle cx="806.0" cy="133.9" r="43" fill="none" stroke="#E2C37A" stroke-width="2"></circle>
+<ellipse cx="806.0" cy="141.9" rx="14" ry="12" fill="#FBF7EC"></ellipse><ellipse cx="789.0" cy="125.9" rx="5.5" ry="7" fill="#FBF7EC"></ellipse><ellipse cx="800.0" cy="115.9" rx="5.5" ry="7" fill="#FBF7EC"></ellipse><ellipse cx="812.0" cy="115.9" rx="5.5" ry="7" fill="#FBF7EC"></ellipse><ellipse cx="823.0" cy="125.9" rx="5.5" ry="7" fill="#FBF7EC"></ellipse>
+<circle cx="1052.0" cy="560.0" r="50" fill="#7E4F24" stroke="#2A2218" stroke-width="5"></circle>
+<circle cx="1052.0" cy="560.0" r="43" fill="none" stroke="#E2C37A" stroke-width="2"></circle>
+<rect x="1047.0" y="533.0" width="10" height="12" fill="#FBF7EC" transform="rotate(0 1052.0 560.0)"></rect><rect x="1047.0" y="533.0" width="10" height="12" fill="#FBF7EC" transform="rotate(45 1052.0 560.0)"></rect><rect x="1047.0" y="533.0" width="10" height="12" fill="#FBF7EC" transform="rotate(90 1052.0 560.0)"></rect><rect x="1047.0" y="533.0" width="10" height="12" fill="#FBF7EC" transform="rotate(135 1052.0 560.0)"></rect><rect x="1047.0" y="533.0" width="10" height="12" fill="#FBF7EC" transform="rotate(180 1052.0 560.0)"></rect><rect x="1047.0" y="533.0" width="10" height="12" fill="#FBF7EC" transform="rotate(225 1052.0 560.0)"></rect><rect x="1047.0" y="533.0" width="10" height="12" fill="#FBF7EC" transform="rotate(270 1052.0 560.0)"></rect><rect x="1047.0" y="533.0" width="10" height="12" fill="#FBF7EC" transform="rotate(315 1052.0 560.0)"></rect><circle cx="1052.0" cy="560.0" r="17" fill="#FBF7EC"></circle><circle cx="1052.0" cy="560.0" r="7" fill="#2A2218"></circle>
+<circle cx="806.0" cy="986.1" r="50" fill="#2E4A7A" stroke="#2A2218" stroke-width="5"></circle>
+<circle cx="806.0" cy="986.1" r="43" fill="none" stroke="#E2C37A" stroke-width="2"></circle>
+<path d="M780.0 986.1 Q806.0 966.1 832.0 986.1 Q806.0 1006.1 780.0 986.1 Z" fill="#FBF7EC"></path><circle cx="806.0" cy="986.1" r="7" fill="#2A2218"></circle><path d="M776.0 980.1 Q766.0 960.1 784.0 956.1 M836.0 980.1 Q846.0 960.1 828.0 956.1" fill="none" stroke="#FBF7EC" stroke-width="3.5" stroke-linecap="round"></path>
+<circle cx="314.0" cy="986.1" r="50" fill="#4F6B34" stroke="#2A2218" stroke-width="5"></circle>
+<circle cx="314.0" cy="986.1" r="43" fill="none" stroke="#E2C37A" stroke-width="2"></circle>
+<path d="M314.0 1012.1 V980.1" stroke="#FBF7EC" stroke-width="4" stroke-linecap="round"></path><path d="M314.0 984.1 Q290.0 980.1 292.0 960.1 Q310.0 964.1 314.0 984.1 Z M314.0 978.1 Q336.0 972.1 334.0 954.1 Q317.0 958.1 314.0 978.1 Z" fill="#FBF7EC"></path><path d="M314.0 1006.1 q-10 4 -16 12 M314.0 1006.1 q10 4 16 12" stroke="#FBF7EC" stroke-width="2.5" fill="none"></path>
+<circle cx="68.0" cy="560.0" r="50" fill="#B8923F" stroke="#2A2218" stroke-width="5"></circle>
+<circle cx="68.0" cy="560.0" r="43" fill="none" stroke="#E2C37A" stroke-width="2"></circle>
+<path d="M68.0 546.0 Q54.0 538.0 38.0 544.0 V576.0 Q54.0 570.0 68.0 578.0 Z M68.0 546.0 Q82.0 538.0 98.0 544.0 V576.0 Q82.0 570.0 68.0 578.0 Z" fill="#FBF7EC"></path><path d="M68.0 546.0 V578.0" stroke="#2A2218" stroke-width="2"></path>
+<circle cx="314.0" cy="133.9" r="50" fill="#2F6460" stroke="#2A2218" stroke-width="5"></circle>
+<circle cx="314.0" cy="133.9" r="43" fill="none" stroke="#E2C37A" stroke-width="2"></circle>
+<path d="M284.0 155.9 L306.0 121.9 L316.0 135.9 L326.0 125.9 L344.0 155.9 Z" fill="#FBF7EC"></path><path d="M328.0 99.9 l3 7 7 1 -5 5 1.5 7 -6.5 -3.5 -6.5 3.5 1.5 -7 -5 -5 7 -1 z" fill="#FBF7EC"></path>
+</svg>
