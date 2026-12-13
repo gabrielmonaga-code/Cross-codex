@@ -14,6 +14,7 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 - [Limites e alcance](mundo/limites.md): **a missão e as regras do mundo. Leia antes de criar qualquer coisa**
 - [Tese e tom](mundo/tese-e-tom.md): do que a CROSS fala e como ela soa
 - [Domínios, Estados e Counters](mundo/dominios-estados-counters.md): **documento oficial v1.1**, a classificação de toda a Criação (5 Domínios, 3 Estados, 15 Counters)
+- [Classificação v1.2 (proposta)](mundo/classificacao-v1.2.md): 6 Domínios, 3 Condições, Planos, classes e subclasses
 - [Cosmologia](mundo/cosmologia.md): Glória, espaço negativo, portões, despertar, caminhos
 - [As Heresias](mundo/heresias.md): o triângulo Teoritmos, Vetignose e Hedonilatria
 - [Tecnologia](mundo/tecnologia.md): os Construtos, feitos e vivos, e a tecnologia nascida deles
@@ -56,6 +57,7 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 - [Caso 02: Gnomos](historia-interativa/caso-02-gnomos.md) (em construção)
 
 ### Ferramentas
+- [Prompts de imagem](ferramentas/prompts-de-imagem.md): a rosácea da Classificação e os slides do Caso 01
 - [CROSS em Campo: prompts dos agentes (OpenBot)](ferramentas/agentes-openbot.md): Roteirista-revisor, Diretor de Arte e Postador/leitor de comentários, versão atual
 - [Agentes da história interativa no Instagram](ferramentas/agentes-instagram.md): prompts do Roteirista, do Diretor de Arte e do Postador
 
