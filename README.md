@@ -22,6 +22,7 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 - [Lugares](mundo/lugares.md): São Paulo, a Boate Madame, Hebrom
 - [Bestiário](mundo/bestiario.md): famílias de criaturas e o que as combate
   - [Gnomos](mundo/criaturas/gnomos.md): o olhar que multiplica
+  - [O Hóspede](mundo/criaturas/hospede.md): o comedor de dias, ficha 001-H
 
 ### Personagens
 - [Protagonistas](personagens/protagonistas.md): Paulo/Nic e a Menina Cinza
