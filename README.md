@@ -54,7 +54,7 @@ Criador: **Gabriel C. da Silva**. O livro é dedicado a Larissa.
 
 ### História interativa (Instagram)
 - [Caso 01: O Último Domingo](historia-interativa/caso-01-o-ultimo-domingo.md)
-- [Caso 02: Gnomos](historia-interativa/caso-02-gnomos.md) (em construção)
+- [Caso 02: Os Gnomos do 47](historia-interativa/caso-02-gnomos.md)
 
 ### Ferramentas
 - [Prompts de imagem](ferramentas/prompts-de-imagem.md): a rosácea da Classificação e os slides do Caso 01
