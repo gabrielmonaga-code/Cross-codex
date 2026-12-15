@@ -40,3 +40,25 @@ Painterly stylized 3D animation look: hand-painted textures with visible brushst
 ```
 
 **Atenção:** no roteiro atual, o Elias chega **de uniforme da companhia de energia**, não de casaco de campo. Ajustar a roupa antes de gerar.
+
+---
+
+## Pôster de filme: CROSS (Hedonilatria)
+
+Pôster cinematográfico vertical, 2:3. A ideia central é a dualidade: Paulo de pé na Praça da Sé, e no reflexo da poça aos pés dele, **o Coroado**. Atrás dele, a CROSS; acima, a Glória rompendo as nuvens; ao fundo, o letreiro vermelho da Boate Madame, como ameaça.
+
+```text
+Cinematic theatrical movie poster, vertical 2:3 composition, painterly stylized 3D animation look with hand-painted brushstroke textures over 3D forms, like a concept-art oil painting, graphic high-contrast lighting with painted rim light. 
+
+Night in downtown São Paulo under fine drizzle. In the center foreground, a tired man in his thirties stands alone on wet cobblestones of a great cathedral square: loosened tie, rolled sleeves, a worn wine-red shirt under an open dark coat, a revolver hanging low in one hand, his face half in shadow and half lit by warm gold. At his feet a large rain puddle reflects him, but the reflection is not him: it shows a tall, regal, inhuman silhouette made of deep negative space, wearing a sharp crown of dark light, with two glowing yellow eyes looking up at the viewer. Beside him, slightly behind, a slender girl with charcoal-grey skin marked by darker natural patterns, long wet black hair and luminous yellow eyes, calm and fearless, one hand reaching toward his. 
+
+Behind them, arranged in a stepped art deco pyramid of silhouettes, the members of a secret Christian order: an elegant older man in a dark three-piece suit holding an open brass pocket watch, a young woman holding a broken medieval greatsword with a black blade wrapped in a rune cloth, a pale young man with messy white hair surrounded by floating playing cards folding into paper butterflies, a tall woman with a shaved head and gold jewelry, and armored figures with belts of bronze prayer beads. Towering behind them, the gothic stone cathedral, and above its spires the storm clouds split open in a vast radiant sunburst of warm golden light shaped like art deco rays, forming a halo over the whole scene. On the far left, partly hidden by rain, a glowing red neon sign of a woman in a hat raising a drink casts a sickly wine-red light, with an unnaturally wide smile full of too many teeth barely visible in the shadows above it. 
+
+Color palette: moss green, parchment cream, aged bronze, brass and old gold, warm amber light, with deep wine red only for the enemy. Hopeful light winning over darkness, epic and reverent mood. Symmetrical, poster-like layout with strong vertical axis. Leave the top 15% as calm dark sky and the bottom 18% as dark wet ground for the title and credits. No text, no letters, no logos, no watermark.
+```
+
+**Dicas:**
+- **Título:** gere sem texto e escreva "CROSS" depois, em Italiana dourada, no espaço de baixo. Por cima pode ir o subtítulo "Hedonilatria" e a frase *"O vazio tem nome."* `[proposta de tagline]`
+- **Se o Coroado sumir do reflexo:** acrescente *"the puddle reflection is the most important detail, clearly showing the crowned dark figure with yellow eyes"*.
+- **Se ficar escuro demais:** acrescente *"the golden sunburst is the brightest element, lighting the faces"*.
+- **Versão teaser, minimalista:** só a poça com o reflexo coroado e os olhos amarelos, a ponta do sapato do Paulo e a luz dourada refletida na água.
